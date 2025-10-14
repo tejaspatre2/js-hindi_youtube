@@ -1,4 +1,4 @@
-let name = "SHobu"
+let name = "tejas "
 console.log(name)
-let surname = "Sheikh"
+let surname = "patre"
 console.log(surname);
